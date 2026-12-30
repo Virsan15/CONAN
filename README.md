@@ -1,4 +1,7 @@
 # CONAN
+
+> **Note:** This fork is being actively used for my Final Year Project replication and extension of CONAN (Li et al., ACM TOIS 2025).
+
 [TOIS 2024] This is source code for paper:[Building A Coding Assistant via Retrieval-Augmented Language Models](https://dl.acm.org/doi/10.1145/3695868)
 
 ## Overview
